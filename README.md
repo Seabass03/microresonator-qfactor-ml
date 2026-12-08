@@ -25,7 +25,7 @@ The dataset contains 4,718 numerically simulated optical microring resonators.
 
 Optical properties directly related to Q-factor were excluded from the predictors to prevent target leakage.
 
-**Dataset source:** [Valencia-Garzon et al. (2025)](https://doi.org/10.3390/data10010003)
+**Dataset source:** [Valencia-Garzon et al. (2025)](https://www.mdpi.com/2306-5729/10/1/3)
 
 ## Methodology
 
